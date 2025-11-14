@@ -1,0 +1,237 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif;
+}
+.logo{
+    width: 80px;
+    margin-top: 15px;
+     margin-left: 15px;
+      margin-bottom: 9px;
+
+}
+
+section{
+    width: 99%;
+}
+
+
+
+.maindiv{
+    background-color: #8b3030;
+    width: 100%;
+    
+    margin-left: 12px;
+    display: flex;
+    border-bottom: 1px solid white;
+}
+
+
+.box1{
+    width:52%;
+    
+    padding-top: 160px;
+    margin-left: 100px;
+    align-items: center;
+}
+
+.box1 h1{
+    color: #fff;
+    font-size: 56px;
+    font-weight: bolder;
+}
+
+.box1 p{
+    padding-top: 10px;
+    font-size: 16px;
+    padding-bottom: 8px;
+}
+.box1 h3{
+    font-size: 20px;
+    font-weight: bolder;
+    margin-top: 5px;
+}
+
+
+
+.leftbtn1 button{
+    float: right;
+    width: 19px;
+    height: 19px;
+}
+
+.fisrtbtn{
+    margin-right: 145px;
+}
+
+.secondbtn{
+    margin-right: 170px;
+}
+
+
+
+/* box 2 form*/
+.box2{
+    margin-top: 30px;
+    width: 65%;
+   
+
+    
+}
+input{
+    border: 1.5px solid white;
+    background-color: #8b3030;
+    margin-top: 10px;
+    width: 400px;
+    padding: 8px;
+    color:#fff;
+    outline: none;
+}
+input::placeholder{
+    color: #fff;
+}
+
+
+.pleasetick{
+    font-size: 15px;
+}
+
+.box2 h3{
+    margin-top: 11px;
+}
+
+
+.box2 p{
+    color: #fff;
+    margin-top: 8px;
+}
+
+.bestS{
+    
+    width: 100%;
+    
+    margin-bottom: 20px;
+}
+.aC{
+    width: 30px;
+    display: flex;
+    padding-left: 0;
+    margin-top: 8px;
+    
+}
+.aC p{
+    margin-left: 0;
+}
+.ap{
+    
+   
+}
+.ab{
+    margin-left: 70px;
+    margin-top: 10px;
+  
+}
+
+.ab1{
+    margin-left: 100px;
+}
+
+.ab2{
+     margin-left: 56px;
+}
+
+.ab3{
+    margin-left: 22px;
+}
+
+.ab4{
+    margin-left: 22px;
+
+}
+.ab5{
+     margin-left: 37px;
+}
+.CheckT{
+    display: flex;
+
+}
+
+
+.ab button{
+      width: 19px;
+    height: 19px;
+}
+.input12{
+    padding-bottom: 33px;
+}
+
+
+
+.mg{
+    margin-top: 10px;
+}
+
+.input3{
+    margin-top: 10px;
+}
+
+.input4{
+    margin-top: 10px;
+}
+
+.input5{
+    margin-top: 10px;
+}
+
+.btn{
+    width: 350px;
+    padding: 14px 10px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    font-size: 24px;
+}
+
+
+/* check box*/
+
+.box input {
+  display: none;
+}
+
+.box span {
+  width: 18px;
+  height: 18px;
+  display: inline-block;
+  background-color:  #8b3030; 
+  border: 1px solid white;
+}
+
+.box input:checked + span {
+  background-color: rgb(205, 88, 88); /* background when checked */
+}
+
+
+.box span i{
+    color: white;
+}
+
+
+.btn i{
+    padding-left: 5px;
+    padding-right:10px;
+}
+
+
+.triangle {
+      width: 0;
+    height: 0;
+    border-left: 85px solid transparent;
+    /* border-right: 50px solid transparent; */
+    border-bottom: 80px solid #fff; 
+    float: right;
+    z-index: 1;
+    margin-top: -80px;
+    margin-right: -12px;
+   
+}

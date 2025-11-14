@@ -1,0 +1,155 @@
+ /* @media (max-width: 992px) {
+  /* styles for small laptops 
+
+  .maindiv{
+    display: flex;
+    flex-direction: column;
+    
+  }
+
+  .box2{
+      margin-left: 100px;
+  }
+
+
+
+  .box1 h3{
+     font-size: 16px;
+  }
+}
+
+
+@media (max-width: 850px){
+
+    .box1{
+        width: 60%;
+    }
+}*/
+
+
+/* -------------------------------------
+   RESPONSIVE CSS START
+-------------------------------------- */
+
+/* Tablets 992px */
+@media (max-width: 992px) {
+
+    .maindiv {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .box1 {
+        width: 100%;
+        margin-left: 0;
+        padding-top: 50px;
+        text-align: center;
+    }
+
+    .box1 h1 {
+        font-size: 45px;
+    }
+
+    .box2 {
+        width: 100%;
+        margin-top: 30px;
+        padding: 0 20px;
+    }
+
+    input {
+        width: 100%;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .triangle {
+        display: none;
+    }
+}
+
+
+
+/* Mobile 768px */
+@media (max-width: 768px) {
+
+    .box1 h1 {
+        font-size: 38px;
+    }
+
+    .box1 p {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    input {
+        width: 100% !important;
+        font-size: 14px;
+    }
+
+    .CheckT {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .ab {
+        margin-top: 10px;
+        margin-left: 0 !important;
+    }
+
+    .input12 {
+        width: 100%;
+    }
+
+    .btn {
+        font-size: 20px;
+        padding: 12px;
+    }
+}
+
+/* Small Mobile 576px */
+@media (max-width: 576px) {
+
+  .box1{
+    width: 100%;
+  }
+
+    .logo {
+        width: 60px;
+        margin-left: 10px;
+    }
+
+    .box1 h1 {
+        font-size: 32px;
+    }
+
+    .maindiv {
+        margin-left: 0;
+        padding: 10px;
+    }
+
+    input {
+        width: 100%;
+        font-size: 13px;
+    }
+
+    .btn {
+        font-size: 18px;
+        width: 100%;
+    }
+
+    h3 {
+        font-size: 16px;
+    }
+
+    .bestS p {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 470px){
+  .box1{
+    width: 100%;
+  }
+}
